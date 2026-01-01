@@ -1,0 +1,2 @@
+lets say mere passs ui layer hai jisme main add to cart krna chahta hu then wo button click karne par ek event handler chalega  jisse ek event dispathc hoga means ek action perform hoga then it goes to redux store aur waha redux store me har ek action ka diferent reducers likha hoga jo action aaya tha redux store me wo action dispatch hoga reducer me then update state response me niklega then redux store se UI update niklega the UI update ho jayega
+
